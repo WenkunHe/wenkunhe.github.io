@@ -1,0 +1,1399 @@
+[
+ {
+  "suite": "libero_spatial",
+  "task_id": 2,
+  "demo": "demo_9",
+  "language": "pick up the black bowl from table center and place it on the plate",
+  "subactions": [
+   {
+    "name": "black bowl on plate",
+    "subs": [
+     "grasp & lift black bowl",
+     "place black bowl on plate"
+    ]
+   }
+  ],
+  "ref_ms": {
+   "grasp & lift black bowl": 541.2,
+   "place black bowl on plate": 442.8
+  },
+  "cards": {
+   "pilot": {
+    "run": "pilot",
+    "success": true,
+    "steps": 95,
+    "calls": 19,
+    "calls_hi": 19,
+    "det_ms": 0.0,
+    "items": [
+     {
+      "sub": "black bowl on plate",
+      "name": "grasp & lift black bowl",
+      "w": 50.0,
+      "q": 1.0,
+      "t_done": 53,
+      "seg": [
+       0,
+       54
+      ],
+      "calls_hi": 11,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 541.2,
+      "ref_ms": 541.2,
+      "r": 1.0,
+      "lat_frac": 0.5,
+      "q_pts": 25.0,
+      "l_pts": 12.5,
+      "score": 37.5
+     },
+     {
+      "sub": "black bowl on plate",
+      "name": "place black bowl on plate",
+      "w": 50.0,
+      "q": 1.0,
+      "t_done": 95,
+      "seg": [
+       54,
+       95
+      ],
+      "calls_hi": 8,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 393.6,
+      "ref_ms": 442.8,
+      "r": 1.125,
+      "lat_frac": 0.5294,
+      "q_pts": 25.0,
+      "l_pts": 13.23529411764706,
+      "score": 38.23529411764706
+     }
+    ],
+    "score": 75.74,
+    "quality_pts": 50.0,
+    "latency_pts": 25.74,
+    "policy_s": 0.935
+   },
+   "switch_det": {
+    "run": "switch_det",
+    "success": true,
+    "steps": 102,
+    "calls": 13,
+    "calls_hi": 3,
+    "det_ms": 29.781818389892578,
+    "items": [
+     {
+      "sub": "black bowl on plate",
+      "name": "grasp & lift black bowl",
+      "w": 50.0,
+      "q": 1.0,
+      "t_done": 54,
+      "seg": [
+       0,
+       55
+      ],
+      "calls_hi": 1,
+      "calls_lo": 6,
+      "det_ms": 16.43085479736328,
+      "cost_ms": 238.43085479736328,
+      "ref_ms": 541.2,
+      "r": 2.27,
+      "lat_frac": 0.6942,
+      "q_pts": 25.0,
+      "l_pts": 17.354367027349927,
+      "score": 42.35436702734992
+     },
+     {
+      "sub": "black bowl on plate",
+      "name": "place black bowl on plate",
+      "w": 50.0,
+      "q": 1.0,
+      "t_done": 102,
+      "seg": [
+       55,
+       102
+      ],
+      "calls_hi": 2,
+      "calls_lo": 4,
+      "det_ms": 13.350963592529297,
+      "cost_ms": 226.95096359252932,
+      "ref_ms": 442.8,
+      "r": 1.951,
+      "lat_frac": 0.6611,
+      "q_pts": 25.0,
+      "l_pts": 16.52853165095988,
+      "score": 41.52853165095988
+     }
+    ],
+    "score": 83.88,
+    "quality_pts": 50.0,
+    "latency_pts": 33.88,
+    "policy_s": 0.465
+   }
+  }
+ },
+ {
+  "suite": "libero_10",
+  "task_id": 7,
+  "demo": "demo_6",
+  "language": "put both the alphabet soup and the cream cheese box in the basket",
+  "subactions": [
+   {
+    "name": "alphabet soup in basket",
+    "subs": [
+     "grasp & lift alphabet soup",
+     "place alphabet soup in basket"
+    ]
+   },
+   {
+    "name": "cream cheese in basket",
+    "subs": [
+     "grasp & lift cream cheese",
+     "place cream cheese in basket"
+    ]
+   }
+  ],
+  "ref_ms": {
+   "grasp & lift alphabet soup": 688.8000000000001,
+   "place alphabet soup in basket": 590.4000000000001,
+   "grasp & lift cream cheese": 688.8000000000001,
+   "place cream cheese in basket": 492.0
+  },
+  "cards": {
+   "pilot": {
+    "run": "pilot",
+    "success": true,
+    "steps": 268,
+    "calls": 54,
+    "calls_hi": 54,
+    "det_ms": 0.0,
+    "items": [
+     {
+      "sub": "alphabet soup in basket",
+      "name": "grasp & lift alphabet soup",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 52,
+      "seg": [
+       0,
+       53
+      ],
+      "calls_hi": 11,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 541.2,
+      "ref_ms": 688.8000000000001,
+      "r": 1.273,
+      "lat_frac": 0.56,
+      "q_pts": 12.5,
+      "l_pts": 7.000000000000001,
+      "score": 19.5
+     },
+     {
+      "sub": "alphabet soup in basket",
+      "name": "place alphabet soup in basket",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 152,
+      "seg": [
+       53,
+       153
+      ],
+      "calls_hi": 20,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 984.0,
+      "ref_ms": 590.4000000000001,
+      "r": 0.6,
+      "lat_frac": 0.375,
+      "q_pts": 12.5,
+      "l_pts": 4.687500000000001,
+      "score": 17.1875
+     },
+     {
+      "sub": "cream cheese in basket",
+      "name": "grasp & lift cream cheese",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 219,
+      "seg": [
+       153,
+       220
+      ],
+      "calls_hi": 13,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 639.6,
+      "ref_ms": 688.8000000000001,
+      "r": 1.077,
+      "lat_frac": 0.5185,
+      "q_pts": 12.5,
+      "l_pts": 6.481481481481483,
+      "score": 18.98148148148148
+     },
+     {
+      "sub": "cream cheese in basket",
+      "name": "place cream cheese in basket",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 268,
+      "seg": [
+       220,
+       268
+      ],
+      "calls_hi": 10,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 492.0,
+      "ref_ms": 492.0,
+      "r": 1.0,
+      "lat_frac": 0.5,
+      "q_pts": 12.5,
+      "l_pts": 6.25,
+      "score": 18.75
+     }
+    ],
+    "score": 74.42,
+    "quality_pts": 50.0,
+    "latency_pts": 24.42,
+    "policy_s": 2.657
+   },
+   "switch_det": {
+    "run": "switch_det",
+    "success": true,
+    "steps": 270,
+    "calls": 39,
+    "calls_hi": 19,
+    "det_ms": 87.80050659179688,
+    "items": [
+     {
+      "sub": "alphabet soup in basket",
+      "name": "grasp & lift alphabet soup",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 50,
+      "seg": [
+       0,
+       51
+      ],
+      "calls_hi": 4,
+      "calls_lo": 4,
+      "det_ms": 17.270803451538086,
+      "cost_ms": 329.2708034515381,
+      "ref_ms": 688.8000000000001,
+      "r": 2.092,
+      "lat_frac": 0.6766,
+      "q_pts": 12.5,
+      "l_pts": 8.457172105132322,
+      "score": 20.957172105132322
+     },
+     {
+      "sub": "alphabet soup in basket",
+      "name": "place alphabet soup in basket",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 112,
+      "seg": [
+       51,
+       113
+      ],
+      "calls_hi": 4,
+      "calls_lo": 5,
+      "det_ms": 20.77817726135254,
+      "cost_ms": 361.57817726135255,
+      "ref_ms": 590.4000000000001,
+      "r": 1.633,
+      "lat_frac": 0.6202,
+      "q_pts": 12.5,
+      "l_pts": 7.752278546164533,
+      "score": 20.252278546164533
+     },
+     {
+      "sub": "cream cheese in basket",
+      "name": "grasp & lift cream cheese",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 211,
+      "seg": [
+       113,
+       212
+      ],
+      "calls_hi": 8,
+      "calls_lo": 6,
+      "det_ms": 30.881881713867188,
+      "cost_ms": 597.2818817138673,
+      "ref_ms": 688.8000000000001,
+      "r": 1.153,
+      "lat_frac": 0.5356,
+      "q_pts": 12.5,
+      "l_pts": 6.694752583347246,
+      "score": 19.194752583347245
+     },
+     {
+      "sub": "cream cheese in basket",
+      "name": "place cream cheese in basket",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 269,
+      "seg": [
+       212,
+       270
+      ],
+      "calls_hi": 3,
+      "calls_lo": 5,
+      "det_ms": 18.869644165039062,
+      "cost_ms": 310.4696441650391,
+      "ref_ms": 492.0,
+      "r": 1.585,
+      "lat_frac": 0.6131,
+      "q_pts": 12.5,
+      "l_pts": 7.663841298818236,
+      "score": 20.163841298818234
+     }
+    ],
+    "score": 80.57,
+    "quality_pts": 50.0,
+    "latency_pts": 30.57,
+    "policy_s": 1.599
+   }
+  }
+ },
+ {
+  "suite": "libero_object",
+  "task_id": 5,
+  "demo": "demo_40",
+  "language": "pick up the tomato sauce and place it in the basket",
+  "subactions": [
+   {
+    "name": "tomato sauce in basket",
+    "subs": [
+     "grasp & lift tomato sauce",
+     "place tomato sauce in basket"
+    ]
+   }
+  ],
+  "ref_ms": {
+   "grasp & lift tomato sauce": 688.8000000000001,
+   "place tomato sauce in basket": 590.4000000000001
+  },
+  "cards": {
+   "pilot": {
+    "run": "pilot",
+    "success": true,
+    "steps": 230,
+    "calls": 46,
+    "calls_hi": 46,
+    "det_ms": 0.0,
+    "items": [
+     {
+      "sub": "tomato sauce in basket",
+      "name": "grasp & lift tomato sauce",
+      "w": 50.0,
+      "q": 1.0,
+      "t_done": 87,
+      "seg": [
+       0,
+       88
+      ],
+      "calls_hi": 18,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 885.6,
+      "ref_ms": 688.8000000000001,
+      "r": 0.778,
+      "lat_frac": 0.4375,
+      "q_pts": 25.0,
+      "l_pts": 10.937500000000002,
+      "score": 35.9375
+     },
+     {
+      "sub": "tomato sauce in basket",
+      "name": "place tomato sauce in basket",
+      "w": 50.0,
+      "q": 1.0,
+      "t_done": 230,
+      "seg": [
+       88,
+       230
+      ],
+      "calls_hi": 28,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 1377.6000000000001,
+      "ref_ms": 590.4000000000001,
+      "r": 0.429,
+      "lat_frac": 0.3,
+      "q_pts": 25.0,
+      "l_pts": 7.5,
+      "score": 32.5
+     }
+    ],
+    "score": 68.44,
+    "quality_pts": 50.0,
+    "latency_pts": 18.44,
+    "policy_s": 2.263
+   },
+   "switch_det": {
+    "run": "switch_det",
+    "success": true,
+    "steps": 163,
+    "calls": 26,
+    "calls_hi": 16,
+    "det_ms": 45.289756774902344,
+    "items": [
+     {
+      "sub": "tomato sauce in basket",
+      "name": "grasp & lift tomato sauce",
+      "w": 50.0,
+      "q": 1.0,
+      "t_done": 104,
+      "seg": [
+       0,
+       105
+      ],
+      "calls_hi": 13,
+      "calls_lo": 5,
+      "det_ms": 29.824495315551758,
+      "cost_ms": 813.4244953155518,
+      "ref_ms": 688.8000000000001,
+      "r": 0.847,
+      "lat_frac": 0.4585,
+      "q_pts": 25.0,
+      "l_pts": 11.463000406196166,
+      "score": 36.463000406196166
+     },
+     {
+      "sub": "tomato sauce in basket",
+      "name": "place tomato sauce in basket",
+      "w": 50.0,
+      "q": 1.0,
+      "t_done": 163,
+      "seg": [
+       105,
+       163
+      ],
+      "calls_hi": 3,
+      "calls_lo": 5,
+      "det_ms": 15.465261459350586,
+      "cost_ms": 307.0652614593506,
+      "ref_ms": 590.4000000000001,
+      "r": 1.923,
+      "lat_frac": 0.6579,
+      "q_pts": 25.0,
+      "l_pts": 16.44631902074856,
+      "score": 41.44631902074856
+     }
+    ],
+    "score": 77.91,
+    "quality_pts": 50.0,
+    "latency_pts": 27.91,
+    "policy_s": 1.12
+   }
+  }
+ },
+ {
+  "suite": "libero_10",
+  "task_id": 0,
+  "demo": "demo_1",
+  "language": "put both the alphabet soup and the tomato sauce in the basket",
+  "subactions": [
+   {
+    "name": "alphabet soup in basket",
+    "subs": [
+     "grasp & lift alphabet soup",
+     "place alphabet soup in basket"
+    ]
+   },
+   {
+    "name": "tomato sauce in basket",
+    "subs": [
+     "grasp & lift tomato sauce",
+     "place tomato sauce in basket"
+    ]
+   }
+  ],
+  "ref_ms": {
+   "grasp & lift alphabet soup": 688.8000000000001,
+   "place alphabet soup in basket": 738.0,
+   "grasp & lift tomato sauce": 688.8000000000001,
+   "place tomato sauce in basket": 492.0
+  },
+  "cards": {
+   "pilot": {
+    "run": "pilot",
+    "success": false,
+    "steps": 520,
+    "calls": 104,
+    "calls_hi": 104,
+    "det_ms": 0.0,
+    "items": [
+     {
+      "sub": "alphabet soup in basket",
+      "name": "grasp & lift alphabet soup",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 81,
+      "seg": [
+       0,
+       82
+      ],
+      "calls_hi": 17,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 836.4000000000001,
+      "ref_ms": 688.8000000000001,
+      "r": 0.824,
+      "lat_frac": 0.4516,
+      "q_pts": 12.5,
+      "l_pts": 5.64516129032258,
+      "score": 18.14516129032258
+     },
+     {
+      "sub": "alphabet soup in basket",
+      "name": "place alphabet soup in basket",
+      "w": 25.0,
+      "q": 0.7028151790807123,
+      "t_done": null,
+      "seg": [
+       82,
+       520
+      ],
+      "calls_hi": 87,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 4280.400000000001,
+      "ref_ms": 738.0,
+      "r": 0.172,
+      "lat_frac": 0.1471,
+      "q_pts": 8.785189738508905,
+      "l_pts": 1.29193966742778,
+      "score": 10.077129405936684
+     },
+     {
+      "sub": "tomato sauce in basket",
+      "name": "grasp & lift tomato sauce",
+      "w": 25.0,
+      "q": 0.0,
+      "t_done": null,
+      "seg": [
+       82,
+       520
+      ],
+      "calls_hi": 87,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 4280.400000000001,
+      "ref_ms": 688.8000000000001,
+      "r": 0.161,
+      "lat_frac": 0.1386,
+      "q_pts": 0.0,
+      "l_pts": 0.0,
+      "score": 0.0
+     },
+     {
+      "sub": "tomato sauce in basket",
+      "name": "place tomato sauce in basket",
+      "w": 25.0,
+      "q": 0.0,
+      "t_done": null,
+      "seg": [
+       82,
+       520
+      ],
+      "calls_hi": 87,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 4280.400000000001,
+      "ref_ms": 492.0,
+      "r": 0.115,
+      "lat_frac": 0.1031,
+      "q_pts": 0.0,
+      "l_pts": 0.0,
+      "score": 0.0
+     }
+    ],
+    "score": 28.22,
+    "quality_pts": 21.29,
+    "latency_pts": 6.94,
+    "policy_s": 5.117
+   },
+   "switch_det": {
+    "run": "switch_det",
+    "success": true,
+    "steps": 299,
+    "calls": 40,
+    "calls_hi": 18,
+    "det_ms": 77.31484985351562,
+    "items": [
+     {
+      "sub": "alphabet soup in basket",
+      "name": "grasp & lift alphabet soup",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 86,
+      "seg": [
+       0,
+       87
+      ],
+      "calls_hi": 6,
+      "calls_lo": 6,
+      "det_ms": 23.199081420898438,
+      "cost_ms": 491.1990814208985,
+      "ref_ms": 688.8000000000001,
+      "r": 1.402,
+      "lat_frac": 0.5837,
+      "q_pts": 12.5,
+      "l_pts": 7.29661584959223,
+      "score": 19.79661584959223
+     },
+     {
+      "sub": "alphabet soup in basket",
+      "name": "place alphabet soup in basket",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 168,
+      "seg": [
+       87,
+       169
+      ],
+      "calls_hi": 4,
+      "calls_lo": 6,
+      "det_ms": 21.419288635253906,
+      "cost_ms": 391.01928863525393,
+      "ref_ms": 738.0,
+      "r": 1.887,
+      "lat_frac": 0.6537,
+      "q_pts": 12.5,
+      "l_pts": 8.170808145493314,
+      "score": 20.670808145493314
+     },
+     {
+      "sub": "tomato sauce in basket",
+      "name": "grasp & lift tomato sauce",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 244,
+      "seg": [
+       169,
+       245
+      ],
+      "calls_hi": 5,
+      "calls_lo": 5,
+      "det_ms": 19.33932113647461,
+      "cost_ms": 409.3393211364746,
+      "ref_ms": 688.8000000000001,
+      "r": 1.683,
+      "lat_frac": 0.6272,
+      "q_pts": 12.5,
+      "l_pts": 7.840535198292901,
+      "score": 20.3405351982929
+     },
+     {
+      "sub": "tomato sauce in basket",
+      "name": "place tomato sauce in basket",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 299,
+      "seg": [
+       245,
+       299
+      ],
+      "calls_hi": 3,
+      "calls_lo": 5,
+      "det_ms": 13.357158660888672,
+      "cost_ms": 304.9571586608887,
+      "ref_ms": 492.0,
+      "r": 1.613,
+      "lat_frac": 0.6173,
+      "q_pts": 12.5,
+      "l_pts": 7.716851443224029,
+      "score": 20.21685144322403
+     }
+    ],
+    "score": 81.02,
+    "quality_pts": 50.0,
+    "latency_pts": 31.02,
+    "policy_s": 1.597
+   }
+  }
+ },
+ {
+  "suite": "libero_10",
+  "task_id": 2,
+  "demo": "demo_32",
+  "language": "turn on the stove and put the moka pot on it",
+  "subactions": [
+   {
+    "name": "turn on flat stove",
+    "subs": [
+     "turn on flat stove"
+    ]
+   },
+   {
+    "name": "moka pot on flat stove cook",
+    "subs": [
+     "grasp & lift moka pot",
+     "place moka pot on flat stove cook"
+    ]
+   }
+  ],
+  "ref_ms": {
+   "turn on flat stove": 836.4000000000001,
+   "grasp & lift moka pot": 1180.8000000000002,
+   "place moka pot on flat stove cook": 418.20000000000005
+  },
+  "cards": {
+   "pilot": {
+    "run": "pilot",
+    "success": false,
+    "steps": 520,
+    "calls": 104,
+    "calls_hi": 104,
+    "det_ms": 0.0,
+    "items": [
+     {
+      "sub": "turn on flat stove",
+      "name": "turn on flat stove",
+      "w": 50.0,
+      "q": 1.0,
+      "t_done": 74,
+      "seg": [
+       0,
+       75
+      ],
+      "calls_hi": 15,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 738.0,
+      "ref_ms": 836.4000000000001,
+      "r": 1.133,
+      "lat_frac": 0.5312,
+      "q_pts": 25.0,
+      "l_pts": 13.28125,
+      "score": 38.28125
+     },
+     {
+      "sub": "moka pot on flat stove cook",
+      "name": "grasp & lift moka pot",
+      "w": 25.0,
+      "q": 0.43715128142100546,
+      "t_done": null,
+      "seg": [
+       75,
+       520
+      ],
+      "calls_hi": 89,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 4378.8,
+      "ref_ms": 1180.8000000000002,
+      "r": 0.27,
+      "lat_frac": 0.2124,
+      "q_pts": 5.464391017762568,
+      "l_pts": 1.1605786232416078,
+      "score": 6.624969641004176
+     },
+     {
+      "sub": "moka pot on flat stove cook",
+      "name": "place moka pot on flat stove cook",
+      "w": 25.0,
+      "q": 0.4526051536762534,
+      "t_done": null,
+      "seg": [
+       75,
+       520
+      ],
+      "calls_hi": 89,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 4378.8,
+      "ref_ms": 418.20000000000005,
+      "r": 0.096,
+      "lat_frac": 0.0872,
+      "q_pts": 5.657564420953168,
+      "l_pts": 0.49322356490360963,
+      "score": 6.150787985856778
+     }
+    ],
+    "score": 51.06,
+    "quality_pts": 36.12,
+    "latency_pts": 14.94,
+    "policy_s": 5.117
+   },
+   "switch_det": {
+    "run": "switch_det",
+    "success": true,
+    "steps": 275,
+    "calls": 42,
+    "calls_hi": 26,
+    "det_ms": 89.86115264892578,
+    "items": [
+     {
+      "sub": "turn on flat stove",
+      "name": "turn on flat stove",
+      "w": 50.0,
+      "q": 1.0,
+      "t_done": 79,
+      "seg": [
+       0,
+       80
+      ],
+      "calls_hi": 8,
+      "calls_lo": 4,
+      "det_ms": 26.310443878173828,
+      "cost_ms": 535.1104438781738,
+      "ref_ms": 836.4000000000001,
+      "r": 1.563,
+      "lat_frac": 0.6098,
+      "q_pts": 25.0,
+      "l_pts": 15.245964836311051,
+      "score": 40.24596483631105
+     },
+     {
+      "sub": "moka pot on flat stove cook",
+      "name": "grasp & lift moka pot",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 194,
+      "seg": [
+       80,
+       195
+      ],
+      "calls_hi": 15,
+      "calls_lo": 5,
+      "det_ms": 37.64176559448242,
+      "cost_ms": 919.6417655944824,
+      "ref_ms": 1180.8000000000002,
+      "r": 1.284,
+      "lat_frac": 0.5622,
+      "q_pts": 12.5,
+      "l_pts": 7.027093177145294,
+      "score": 19.527093177145293
+     },
+     {
+      "sub": "moka pot on flat stove cook",
+      "name": "place moka pot on flat stove cook",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 275,
+      "seg": [
+       195,
+       275
+      ],
+      "calls_hi": 3,
+      "calls_lo": 7,
+      "det_ms": 25.90894317626953,
+      "cost_ms": 375.1089431762696,
+      "ref_ms": 418.20000000000005,
+      "r": 1.115,
+      "lat_frac": 0.5272,
+      "q_pts": 12.5,
+      "l_pts": 6.58948830082516,
+      "score": 19.08948830082516
+     }
+    ],
+    "score": 78.86,
+    "quality_pts": 50.0,
+    "latency_pts": 28.86,
+    "policy_s": 1.83
+   }
+  }
+ },
+ {
+  "suite": "libero_10",
+  "task_id": 3,
+  "demo": "demo_5",
+  "language": "put the black bowl in the bottom drawer of the cabinet and close it",
+  "subactions": [
+   {
+    "name": "close white cabinet bottom",
+    "subs": [
+     "close white cabinet bottom"
+    ]
+   },
+   {
+    "name": "black bowl in white cabinet bottom",
+    "subs": [
+     "grasp & lift black bowl",
+     "place black bowl in white cabinet bottom"
+    ]
+   }
+  ],
+  "ref_ms": {
+   "close white cabinet bottom": 738.0,
+   "grasp & lift black bowl": 984.0,
+   "place black bowl in white cabinet bottom": 492.0
+  },
+  "cards": {
+   "pilot": {
+    "run": "pilot",
+    "success": false,
+    "steps": 520,
+    "calls": 104,
+    "calls_hi": 104,
+    "det_ms": 0.0,
+    "items": [
+     {
+      "sub": "close white cabinet bottom",
+      "name": "close white cabinet bottom",
+      "w": 50.0,
+      "q": 0.9945224503517087,
+      "t_done": null,
+      "seg": [
+       142,
+       520
+      ],
+      "calls_hi": 75,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 3690.0,
+      "ref_ms": 738.0,
+      "r": 0.2,
+      "lat_frac": 0.1667,
+      "q_pts": 24.86306125879272,
+      "l_pts": 4.14384354313212,
+      "score": 29.00690480192484
+     },
+     {
+      "sub": "black bowl in white cabinet bottom",
+      "name": "grasp & lift black bowl",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 90,
+      "seg": [
+       0,
+       91
+      ],
+      "calls_hi": 19,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 934.8000000000001,
+      "ref_ms": 984.0,
+      "r": 1.053,
+      "lat_frac": 0.5128,
+      "q_pts": 12.5,
+      "l_pts": 6.4102564102564115,
+      "score": 18.910256410256412
+     },
+     {
+      "sub": "black bowl in white cabinet bottom",
+      "name": "place black bowl in white cabinet bottom",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 141,
+      "seg": [
+       91,
+       142
+      ],
+      "calls_hi": 10,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 492.0,
+      "ref_ms": 492.0,
+      "r": 1.0,
+      "lat_frac": 0.5,
+      "q_pts": 12.5,
+      "l_pts": 6.25,
+      "score": 18.75
+     }
+    ],
+    "score": 66.67,
+    "quality_pts": 49.86,
+    "latency_pts": 16.8,
+    "policy_s": 5.117
+   },
+   "switch_det": {
+    "run": "switch_det",
+    "success": true,
+    "steps": 230,
+    "calls": 35,
+    "calls_hi": 20,
+    "det_ms": 81.62236022949219,
+    "items": [
+     {
+      "sub": "close white cabinet bottom",
+      "name": "close white cabinet bottom",
+      "w": 50.0,
+      "q": 1.0,
+      "t_done": 230,
+      "seg": [
+       133,
+       230
+      ],
+      "calls_hi": 17,
+      "calls_lo": 2,
+      "det_ms": 33.76007080078125,
+      "cost_ms": 927.7600708007814,
+      "ref_ms": 738.0,
+      "r": 0.795,
+      "lat_frac": 0.443,
+      "q_pts": 25.0,
+      "l_pts": 11.076024887023811,
+      "score": 36.07602488702381
+     },
+     {
+      "sub": "black bowl in white cabinet bottom",
+      "name": "grasp & lift black bowl",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 85,
+      "seg": [
+       0,
+       86
+      ],
+      "calls_hi": 0,
+      "calls_lo": 9,
+      "det_ms": 31.07738494873047,
+      "cost_ms": 290.27738494873046,
+      "ref_ms": 984.0,
+      "r": 3.39,
+      "lat_frac": 0.7722,
+      "q_pts": 12.5,
+      "l_pts": 9.652529461232557,
+      "score": 22.152529461232557
+     },
+     {
+      "sub": "black bowl in white cabinet bottom",
+      "name": "place black bowl in white cabinet bottom",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 132,
+      "seg": [
+       86,
+       133
+      ],
+      "calls_hi": 3,
+      "calls_lo": 4,
+      "det_ms": 16.78490447998047,
+      "cost_ms": 279.5849044799805,
+      "ref_ms": 492.0,
+      "r": 1.76,
+      "lat_frac": 0.6376,
+      "q_pts": 12.5,
+      "l_pts": 7.970606947196397,
+      "score": 20.470606947196398
+     }
+    ],
+    "score": 78.7,
+    "quality_pts": 50.0,
+    "latency_pts": 28.7,
+    "policy_s": 1.498
+   }
+  }
+ },
+ {
+  "suite": "libero_10",
+  "task_id": 5,
+  "demo": "demo_22",
+  "language": "pick up the book and place it in the back compartment of the caddy",
+  "subactions": [
+   {
+    "name": "black book in desk caddy back",
+    "subs": [
+     "grasp & lift black book",
+     "place black book in desk caddy back"
+    ]
+   }
+  ],
+  "ref_ms": {
+   "grasp & lift black book": 787.2,
+   "place black book in desk caddy back": 934.8000000000001
+  },
+  "cards": {
+   "pilot": {
+    "run": "pilot",
+    "success": false,
+    "steps": 520,
+    "calls": 104,
+    "calls_hi": 104,
+    "det_ms": 0.0,
+    "items": [
+     {
+      "sub": "black book in desk caddy back",
+      "name": "grasp & lift black book",
+      "w": 50.0,
+      "q": 1.0,
+      "t_done": 105,
+      "seg": [
+       0,
+       106
+      ],
+      "calls_hi": 22,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 1082.4,
+      "ref_ms": 787.2,
+      "r": 0.727,
+      "lat_frac": 0.4211,
+      "q_pts": 25.0,
+      "l_pts": 10.526315789473685,
+      "score": 35.526315789473685
+     },
+     {
+      "sub": "black book in desk caddy back",
+      "name": "place black book in desk caddy back",
+      "w": 50.0,
+      "q": 0.0,
+      "t_done": null,
+      "seg": [
+       106,
+       520
+      ],
+      "calls_hi": 82,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 4034.4,
+      "ref_ms": 934.8000000000001,
+      "r": 0.232,
+      "lat_frac": 0.1881,
+      "q_pts": 0.0,
+      "l_pts": 0.0,
+      "score": 0.0
+     }
+    ],
+    "score": 35.53,
+    "quality_pts": 25.0,
+    "latency_pts": 10.53,
+    "policy_s": 5.117
+   },
+   "switch_det": {
+    "run": "switch_det",
+    "success": false,
+    "steps": 520,
+    "calls": 91,
+    "calls_hi": 76,
+    "det_ms": 153.53990173339844,
+    "items": [
+     {
+      "sub": "black book in desk caddy back",
+      "name": "grasp & lift black book",
+      "w": 50.0,
+      "q": 1.0,
+      "t_done": 95,
+      "seg": [
+       0,
+       96
+      ],
+      "calls_hi": 3,
+      "calls_lo": 9,
+      "det_ms": 28.645038604736328,
+      "cost_ms": 435.44503860473634,
+      "ref_ms": 787.2,
+      "r": 1.808,
+      "lat_frac": 0.6438,
+      "q_pts": 25.0,
+      "l_pts": 16.09624983425976,
+      "score": 41.09624983425976
+     },
+     {
+      "sub": "black book in desk caddy back",
+      "name": "place black book in desk caddy back",
+      "w": 50.0,
+      "q": 0.0,
+      "t_done": null,
+      "seg": [
+       96,
+       520
+      ],
+      "calls_hi": 73,
+      "calls_lo": 6,
+      "det_ms": 124.89486694335938,
+      "cost_ms": 3889.29486694336,
+      "ref_ms": 934.8000000000001,
+      "r": 0.24,
+      "lat_frac": 0.1938,
+      "q_pts": 0.0,
+      "l_pts": 0.0,
+      "score": 0.0
+     }
+    ],
+    "score": 41.1,
+    "quality_pts": 25.0,
+    "latency_pts": 16.1,
+    "policy_s": 4.325
+   }
+  }
+ },
+ {
+  "suite": "libero_goal",
+  "task_id": 3,
+  "demo": "demo_14",
+  "language": "open the top drawer and put the bowl inside",
+  "subactions": [
+   {
+    "name": "open wooden cabinet top",
+    "subs": [
+     "open wooden cabinet top"
+    ]
+   },
+   {
+    "name": "black bowl in wooden cabinet top",
+    "subs": [
+     "grasp & lift black bowl",
+     "place black bowl in wooden cabinet top"
+    ]
+   }
+  ],
+  "ref_ms": {
+   "open wooden cabinet top": 590.4000000000001,
+   "grasp & lift black bowl": 738.0,
+   "place black bowl in wooden cabinet top": 492.0
+  },
+  "cards": {
+   "pilot": {
+    "run": "pilot",
+    "success": false,
+    "steps": 300,
+    "calls": 60,
+    "calls_hi": 60,
+    "det_ms": 0.0,
+    "items": [
+     {
+      "sub": "open wooden cabinet top",
+      "name": "open wooden cabinet top",
+      "w": 50.0,
+      "q": 1.0,
+      "t_done": 52,
+      "seg": [
+       0,
+       53
+      ],
+      "calls_hi": 11,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 541.2,
+      "ref_ms": 590.4000000000001,
+      "r": 1.091,
+      "lat_frac": 0.5217,
+      "q_pts": 25.0,
+      "l_pts": 13.043478260869568,
+      "score": 38.04347826086957
+     },
+     {
+      "sub": "black bowl in wooden cabinet top",
+      "name": "grasp & lift black bowl",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 295,
+      "seg": [
+       53,
+       296
+      ],
+      "calls_hi": 49,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 2410.8,
+      "ref_ms": 738.0,
+      "r": 0.306,
+      "lat_frac": 0.2344,
+      "q_pts": 12.5,
+      "l_pts": 2.9296874999999996,
+      "score": 15.4296875
+     },
+     {
+      "sub": "black bowl in wooden cabinet top",
+      "name": "place black bowl in wooden cabinet top",
+      "w": 25.0,
+      "q": 0.25266382793952225,
+      "t_done": null,
+      "seg": [
+       296,
+       300
+      ],
+      "calls_hi": 0,
+      "calls_lo": 0,
+      "det_ms": 0.0,
+      "cost_ms": 0.0,
+      "ref_ms": 492.0,
+      "r": null,
+      "lat_frac": 1.0,
+      "q_pts": 3.158297849244028,
+      "l_pts": 3.158297849244028,
+      "score": 6.316595698488056
+     }
+    ],
+    "score": 59.79,
+    "quality_pts": 40.66,
+    "latency_pts": 19.13,
+    "policy_s": 2.952
+   },
+   "switch_det": {
+    "run": "switch_det",
+    "success": true,
+    "steps": 176,
+    "calls": 19,
+    "calls_hi": 1,
+    "det_ms": 63.02142333984375,
+    "items": [
+     {
+      "sub": "open wooden cabinet top",
+      "name": "open wooden cabinet top",
+      "w": 50.0,
+      "q": 1.0,
+      "t_done": 55,
+      "seg": [
+       0,
+       56
+      ],
+      "calls_hi": 0,
+      "calls_lo": 6,
+      "det_ms": 19.9887752532959,
+      "cost_ms": 192.7887752532959,
+      "ref_ms": 590.4000000000001,
+      "r": 3.062,
+      "lat_frac": 0.7538,
+      "q_pts": 25.0,
+      "l_pts": 18.84603108008842,
+      "score": 43.84603108008842
+     },
+     {
+      "sub": "black bowl in wooden cabinet top",
+      "name": "grasp & lift black bowl",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 124,
+      "seg": [
+       56,
+       125
+      ],
+      "calls_hi": 0,
+      "calls_lo": 7,
+      "det_ms": 25.899171829223633,
+      "cost_ms": 227.49917182922363,
+      "ref_ms": 738.0,
+      "r": 3.244,
+      "lat_frac": 0.7644,
+      "q_pts": 12.5,
+      "l_pts": 9.554643099819984,
+      "score": 22.054643099819984
+     },
+     {
+      "sub": "black bowl in wooden cabinet top",
+      "name": "place black bowl in wooden cabinet top",
+      "w": 25.0,
+      "q": 1.0,
+      "t_done": 176,
+      "seg": [
+       125,
+       176
+      ],
+      "calls_hi": 1,
+      "calls_lo": 5,
+      "det_ms": 17.13347625732422,
+      "cost_ms": 210.3334762573242,
+      "ref_ms": 492.0,
+      "r": 2.339,
+      "lat_frac": 0.7005,
+      "q_pts": 12.5,
+      "l_pts": 8.75652408421827,
+      "score": 21.25652408421827
+     }
+    ],
+    "score": 87.16,
+    "quality_pts": 50.0,
+    "latency_pts": 37.16,
+    "policy_s": 0.631
+   }
+  }
+ }
+]
